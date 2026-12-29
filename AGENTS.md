@@ -7,7 +7,7 @@ the context needed to work reliably in this repository.
 
 Engineering guide for East African developer stack. Docs only — no app.
 
-**Live app:** https://nairobistack.streamlit.app  
+**Live app:** https://gabrielmahia.github.io/nairobi-stack  
 **Portfolio:** https://gabrielmahia.github.io
 
 ## Structure
