@@ -44,4 +44,4 @@ Use the ECB (Frankfurter API) or Open Exchange Rates for the mid-market rate.
 
 ---
 
-*See [remit-lens](https://remit-lens.streamlit.app) — a live aggregator built from this research.*
+*See [remit-lens](https://tumapesa.streamlit.app) — a live aggregator built from this research.*

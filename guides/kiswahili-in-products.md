@@ -72,4 +72,4 @@ its training data for Swahili is weak.
 
 ---
 
-*See [Jibu](https://jibu.streamlit.app) — bilingual civic rights assistant built on this approach.*
+*See [Jibu](https://jibuyangu.streamlit.app) — bilingual civic rights assistant built on this approach.*
