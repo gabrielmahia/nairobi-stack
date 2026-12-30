@@ -210,7 +210,7 @@ Measured, for orientation (dates differ by row):
 | Hugging Face | 15 datasets and 2 Spaces (2026-10-27) |
 | Kaggle | 16 datasets (2026-10-27) |
 | Dev.to | 45 articles (2026-10-27) |
-| `mpesa-mcp` | 0.5.0, 24 tools (2026-10-27) |
+| `mpesa-mcp` | 0.7.5, 24 tools (2026-12-29) |
 
 Not re-checked since June 2026, so not stated here: Smithery, awesome-mcp-servers and DPGA submission status, and article view counts.
 
